@@ -9,7 +9,7 @@ design note. The daily build routine picks up the next unchecked phase.
 - [x] **Phase 0 — Scaffold.** Packaging, match metrics (exact match, token-F1),
   deterministic groundedness proxy, PII guardrail + redaction, `lens` CLI, tests, ruff,
   CI, Docker skeleton, roadmap.
-- [ ] **Phase 1 — Core data model.** `EvalCase`, `EvalResult`, `EvalSuite` schemas;
+- [x] **Phase 1 — Core data model.** `EvalCase`, `EvalResult`, `EvalSuite` schemas;
   JSONL golden-dataset loader.
 - [ ] **Phase 2 — Evaluator interface.** Pluggable evaluator protocol; register the
   Phase-0 metrics behind it; aggregate suite scores.
