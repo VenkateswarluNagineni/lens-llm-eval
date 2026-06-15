@@ -11,7 +11,7 @@ design note. The daily build routine picks up the next unchecked phase.
   CI, Docker skeleton, roadmap.
 - [x] **Phase 1 — Core data model.** `EvalCase`, `EvalResult`, `EvalSuite` schemas;
   JSONL golden-dataset loader.
-- [ ] **Phase 2 — Evaluator interface.** Pluggable evaluator protocol; register the
+- [x] **Phase 2 — Evaluator interface.** Pluggable evaluator protocol; register the
   Phase-0 metrics behind it; aggregate suite scores.
 
 ## Runners & guardrails
