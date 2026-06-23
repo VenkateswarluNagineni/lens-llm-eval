@@ -15,7 +15,7 @@ design note. The daily build routine picks up the next unchecked phase.
   Phase-0 metrics behind it; aggregate suite scores.
 
 ## Runners & guardrails
-- [ ] **Phase 3 — Model runner abstraction.** One interface for multiple targets;
+- [x] **Phase 3 — Model runner abstraction.** One interface for multiple targets;
   Anthropic (Claude) runner + a deterministic mock runner for tests.
 - [ ] **Phase 4 — Output guardrails.** JSON-schema validation, refusal detection,
   jailbreak/prompt-injection heuristics behind `GuardResult`.
